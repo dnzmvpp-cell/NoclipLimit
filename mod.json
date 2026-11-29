@@ -1,0 +1,19 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "android": "2.2081",
+    "win": "2.2081"
+  },
+  "id": "jogador.noclip-limite",
+  "name": "Better Noclip",
+  "version": "v2.2.0",
+  "developer": "Jogador",
+  "description": "Noclip com Accuracy Limit, Death Limit, tint e historico de progresso.",
+  "settings": {
+    "ativado": {
+      "type": "bool",
+      "name": "Noclip ativado",
+      "default": false
+    }
+  }
+}
