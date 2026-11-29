@@ -1,0 +1,23 @@
+{
+  "geode": "5.11.2",
+  "gd": { "android": "2.2081", "win": "2.2081" },
+  "id": "jogador.noclip-limite",
+  "name": "Noclip Limite",
+  "version": "v1.0.0",
+  "developer": "Jogador",
+  "description": "Noclip com limite de mortes por porcentagem.",
+  "settings": {
+    "ativado": {
+      "type": "bool",
+      "name": "Noclip ativado",
+      "default": false
+    },
+    "regras": {
+      "type": "string",
+      "name": "Regras (porcentagem:mortes)",
+      "description": "Ex: 0:0, 30:5, 45:2 = a partir de 0% nenhuma morte, a partir de 30% 5 mortes, a partir de 45% 2 mortes.",
+      "default": "0:0, 30:5, 45:2",
+      "filter": "0123456789:, "
+    }
+  }
+}
